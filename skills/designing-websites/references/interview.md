@@ -36,4 +36,4 @@ For work done at a company, agree how to describe it: the achievement and the fi
 
 ## Short version
 
-One message. Clickable: who visits and what they should do; motion level; languages and who checks them; the closest feel. Typed: names and contact details, true facts to show, pictures or logo, one site they love and one they hate, where it will be published.
+One message. Clickable: who visits and what they should do; motion level; languages and who checks them; the closest feel. Typed: names and contact details, true facts to show, pictures or logo, one site they love and one they hate, where it will be published. If they choose level 3 or 4, follow up with where the models come from and whether there is sound.

@@ -60,7 +60,7 @@ Write `docs/website-brief.md`, one page:
 6. **Motion level**, languages, technology, where it will be hosted
 7. **Not included**
 
-Show it in the chat in short form. Ask: "Which concept shall I build the sample screen from?" End your turn.
+Show it in the chat in short form. Ask: "If this plan is right, which concept shall I build the sample from?" End your turn.
 
 ## 4. Sample (gate 2)
 
@@ -70,7 +70,7 @@ No pictures from them yet? Build on type, colour and drawing, and mark the photo
 
 Take pictures at 1440 and 390 px wide, look at them, fix what you see, then show them with the running address. Ask: "What feels wrong here, or shall I build the rest like this?" End your turn.
 
-If they reject it, change the idea, not the details. Two rejections of the same part mean the method is wrong: stop adjusting and offer a different way to make it.
+If they reject it, change the idea, not the details. Two rejections of the same part mean the method is wrong: stop adjusting and offer a different way to make it, or a concept that does not need it.
 
 ## 5. Build
 
@@ -105,4 +105,4 @@ Show the pictures, what was checked, and what could not be (real phones, sound, 
 | "I will put in a number and change it later" | It will ship. Leave a visible gap or cut the line |
 | "The deploy command works and they sounded happy" | Publishing needs its own yes |
 
-If the user says in plain words to skip a gate ("no review, just deploy"), do that, tell them once what will not have been checked, and still run the script.
+If the user says in plain words to skip a gate ("no review, just deploy"), do that, and tell them once what will not have been checked. The script and the "Safe" list in the launch reference still run. Fix quick faults and publish, but stop for a leaked secret, a broken page or a form that loses messages. If sections are unfinished, ask whether to publish without them.
